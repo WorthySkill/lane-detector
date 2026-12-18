@@ -1,0 +1,14 @@
+{
+  "day": {
+    "frames": 521,
+    "both_lanes_detected_pct": 100.0,
+    "jitter_raw_px": 2.55,
+    "jitter_smoothed_px": 0.57
+  },
+  "night": {
+    "frames": 521,
+    "both_lanes_detected_pct": 100.0,
+    "jitter_raw_px": 2.57,
+    "jitter_smoothed_px": 0.56
+  }
+}
